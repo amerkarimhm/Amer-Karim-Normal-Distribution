@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-normal-distribution",
+  "version": "1.0.0",
+  "description": "The normal distribution: z scores, the area under the curve between two values, and the reading a percentage cuts off - an Arabic statistics study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["maths", "statistics", "normal distribution", "z score", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
